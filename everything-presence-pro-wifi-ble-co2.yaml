@@ -32,6 +32,7 @@ packages:
    sen0609_base: !include common/sen0609-base.yaml
    bluetooth_base: !include common/bluetooth-base.yaml
    co2_base: !include common/co2-base.yaml
+   bme680_base: !include common/bme680.yaml
 
 esphome:
   name: ${name}
@@ -64,4 +65,3 @@ esp32_improv:
   authorizer: none
 
 improv_serial:
-
