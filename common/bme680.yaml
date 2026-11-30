@@ -18,7 +18,6 @@ sensor:
     gas_resistance:
       id: "gas_resistance"
       name: "BME680 Gas Resistance"
-    address: 0x77
     update_interval: 60s
   - platform: template
     name: "BME680 Indoor Air Quality"
