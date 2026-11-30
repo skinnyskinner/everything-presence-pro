@@ -18,7 +18,7 @@ sensor:
     gas_resistance:
       id: "gas_resistance"
       name: "BME680 Gas Resistance"
-    update_interval: 60s
+    update_interval: 30s
   - platform: template
     name: "BME680 Indoor Air Quality"
     id: iaq
