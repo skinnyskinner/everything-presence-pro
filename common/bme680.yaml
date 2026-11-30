@@ -1,12 +1,8 @@
-i2c:
-  - id: bus_b
-    scl: GPIO16
-    sda: GPIO4
-    scan: true
-
 sensor:
   - platform: bme680
     id: "bme680_sensor"
+    i2c_id: bus_b
+    address: 0x77
     temperature:
       name: "BME680 Temperature"
       oversampling: 16x
